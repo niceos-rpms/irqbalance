@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Irqbalance/irqbalance"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "irqbalance",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "irqbalance"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ca8dcadaebfa27815e53ae1068551777fafdbc30b516b056283e05c7e088671d"
+        }
+      ],
+      "purl": "pkg:rpm/irqbalance@1.9.4-1",
+      "type": "library",
+      "version": "1.9.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f37bb2e27c2e9ec609131d0ee3f770185d3845f79ee6ef11477ea0ffb600a561"
+        }
+      ],
+      "name": "irqbalance-1.9.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "irqbalance-1.9.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "irqbalance-1.9.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Irqbalance/irqbalance"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "irqbalance",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "irqbalance"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ca8dcadaebfa27815e53ae1068551777fafdbc30b516b056283e05c7e088671d"
+        }
+      ],
+      "purl": "pkg:rpm/irqbalance@1.9.4-1",
+      "type": "library",
+      "version": "1.9.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
