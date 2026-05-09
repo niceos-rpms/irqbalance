@@ -1,5 +1,5 @@
 Name:           irqbalance
-Version:        1.9.4
+Version:        1.9.5
 Release:        1%{?dist}
 Summary:        IRQ balancing for multi-core systems
 Summary(ru):    Балансировка прерываний для многоядерных систем
@@ -12,15 +12,18 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-# RU: Источник задан локальным архивом, как в исходном spec.
-# EN: Source is a local tarball, as in the original spec.
-Source0:        %{name}-%{version}.tar.gz
+Source0:        https://github.com/Irqbalance/irqbalance/archive/refs/tags/v1.9.5.tar.gz#%{name}-%{version}.tar.gz
 
-BuildRequires:  glib-devel
+BuildRequires:  autoconf automake libtool libcap-ng
+BuildRequires:  pkgconf libcap-ng-devel
+BuildRequires:  systemd ncurses-devel
+BuildRequires:  pkgconfig(glib-2.0)
+BuildRequires:  pcre2-devel
 BuildRequires:  numactl-devel
-BuildRequires:  systemd-devel
+BuildRequires:  systemd-devel 
 
 Requires:       glib
+Requires: 	ncurses-libs
 Requires:       numactl-libs
 Requires:       systemd
 
@@ -47,17 +50,16 @@ sh ./autogen.sh
 %make_build
 
 %install
-%make_install %{?_smp_mflags}
-
-install -D -m 0644 misc/irqbalance.env %{buildroot}%{_sysconfdir}/sysconfig/irqbalance
-sed -i 's#/path/to/irqbalance.env#%{_sysconfdir}/sysconfig/irqbalance#' misc/irqbalance.service
-
-mkdir -p %{buildroot}%{_unitdir}
-install -D -m 0644 misc/irqbalance.service %{buildroot}%{_unitdir}/irqbalance.service
+install -D -p -m 0755 %{name} %{buildroot}%{_sbindir}/%{name}
+install -D -p -m 0644 ./misc/irqbalance.service %{buildroot}/%{_unitdir}/irqbalance.service
+install -D -p -m 0644 ./misc/irqbalance.env %{buildroot}%{_sysconfdir}/sysconfig/%{name}
+install -d %{buildroot}%{_mandir}/man1/
+install -p -m 0644 ./irqbalance.1 %{buildroot}%{_mandir}/man1/
+install -d %{buildroot}%{_libexecdir}/irqbalance/
 
 %if 0%{?with_check}
 %check
-make -k check %{?_smp_mflags} |& tee %{_specdir}/%{name}-check-log || %{nocheck}
+make check
 %endif
 
 %post
@@ -70,13 +72,20 @@ make -k check %{?_smp_mflags} |& tee %{_specdir}/%{name}-check-log || %{nocheck}
 %systemd_postun_with_restart %{name}.service
 
 %files
-%defattr(-,root,root,-)
-%{_sbindir}/*
-%{_unitdir}/*
-%{_datadir}/*
-%config(noreplace) %{_sysconfdir}/*
-%exclude %dir %{_libdir}/debug
+%doc COPYING AUTHORS
+%{_sbindir}/irqbalance
+%{_unitdir}/irqbalance.service
+%{_mandir}/man1/*
+%dir %{_libexecdir}/irqbalance
+%config(noreplace) %{_sysconfdir}/sysconfig/irqbalance
 
 %changelog
+* Sun May 10 2026 NiceOS Team <support@niceos.ru> - 1.9.5-1
+- Upstream release adds Meson build support and several bugfixes/hardening updates.
+- Validate systemd unit, EnvironmentFile handling, and build flow in NiceOS before merge.
+- В upstream-релизе добавлена поддержка сборки через Meson и несколько исправлений/улучшений надёжности.
+- Перед включением в NiceOS требуется проверить systemd-юнит, обработку EnvironmentFile и текущий сценарий сборки.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.4-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
