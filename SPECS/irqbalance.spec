@@ -12,7 +12,7 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-Source0:        https://github.com/Irqbalance/irqbalance/archive/refs/tags/v1.9.5.tar.gz#%{name}-%{version}.tar.gz
+Source0:        https://github.com/Irqbalance/irqbalance/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 
 BuildRequires:  autoconf automake libtool libcap-ng
 BuildRequires:  pkgconf libcap-ng-devel
