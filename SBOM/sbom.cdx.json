@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.9.4-1"
+          "value": "1.9.5-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555"
+          "value": "3da646a9766d15ee5afd0f20d54f59c6b2db9f9364756b0062157c7b38524fa8"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "ca8dcadaebfa27815e53ae1068551777fafdbc30b516b056283e05c7e088671d"
+          "value": "c5e9fab7fa997f33b9494d75016ebcd4e6884f343f7b055a1e6f7ef9158e5cc7"
         }
       ],
-      "purl": "pkg:rpm/irqbalance@1.9.4-1",
+      "purl": "pkg:rpm/irqbalance@1.9.5-1",
       "type": "library",
-      "version": "1.9.4-1"
+      "version": "1.9.5-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f37bb2e27c2e9ec609131d0ee3f770185d3845f79ee6ef11477ea0ffb600a561"
+          "content": "c5fc3b1880136437d297afe9a7833781e7849939e104d0780888ffcafc37e339"
         }
       ],
-      "name": "irqbalance-1.9.4.tar.gz",
+      "name": "irqbalance-1.9.5.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "irqbalance-1.9.4.tar.gz"
+          "value": "https://github.com/Irqbalance/irqbalance/archive/refs/tags/v1.9.5.tar.gz#irqbalance-1.9.5.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "irqbalance-1.9.4.tar.gz"
+          "value": "irqbalance-1.9.5.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.9.4-1"
+          "value": "1.9.5-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555"
+          "value": "3da646a9766d15ee5afd0f20d54f59c6b2db9f9364756b0062157c7b38524fa8"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "ca8dcadaebfa27815e53ae1068551777fafdbc30b516b056283e05c7e088671d"
+          "value": "c5e9fab7fa997f33b9494d75016ebcd4e6884f343f7b055a1e6f7ef9158e5cc7"
         }
       ],
-      "purl": "pkg:rpm/irqbalance@1.9.4-1",
+      "purl": "pkg:rpm/irqbalance@1.9.5-1",
       "type": "library",
-      "version": "1.9.4-1"
+      "version": "1.9.5-1"
     },
     "tools": [
       {

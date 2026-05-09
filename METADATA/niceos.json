@@ -8,12 +8,17 @@
   ],
   "dependencies_from_spec": {
     "BuildRequires": [
-      "glib-devel",
+      "autoconf automake libtool libcap-ng",
       "numactl-devel",
+      "pcre2-devel",
+      "pkgconf libcap-ng-devel",
+      "pkgconfig(glib-2.0)",
+      "systemd ncurses-devel",
       "systemd-devel"
     ],
     "Requires": [
       "glib",
+      "ncurses-libs",
       "numactl-libs",
       "systemd"
     ]
@@ -24,7 +29,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/irqbalance@1.9.4-1"
+    "purl_rpm": "pkg:rpm/irqbalance@1.9.5-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -34,13 +39,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "ca8dcadaebfa27815e53ae1068551777fafdbc30b516b056283e05c7e088671d",
+  "lock_sha256": "c5e9fab7fa997f33b9494d75016ebcd4e6884f343f7b055a1e6f7ef9158e5cc7",
   "metadata_format": 2,
   "package_dir": "irqbalance",
   "package_dir_policy": "spec-basename",
@@ -62,16 +67,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "irqbalance-1.9.4.tar.gz",
-        "gost12": "ac12e0cd7c07ccb18f4a23e2a5f7648058d9ea7668f29dabdd591445a0f6ab45",
+        "dst_name": "irqbalance-1.9.5.tar.gz",
+        "gost12": "e65ce2ba60d5ddcc239ada0e7fcd8945632cbbc224a6d0ace2a18f27cf462fa7",
         "index": 0,
         "kind": "Source",
-        "pool_path": "irqbalance-1.9.4.tar.gz",
-        "remote_url": null,
-        "sha256": "f37bb2e27c2e9ec609131d0ee3f770185d3845f79ee6ef11477ea0ffb600a561",
-        "size": 63005,
-        "token": "irqbalance-1.9.4.tar.gz",
-        "wanted": "irqbalance-1.9.4.tar.gz"
+        "pool_path": "irqbalance-1.9.5.tar.gz",
+        "remote_url": "https://github.com/Irqbalance/irqbalance/archive/refs/tags/v1.9.5.tar.gz#irqbalance-1.9.5.tar.gz",
+        "sha256": "c5fc3b1880136437d297afe9a7833781e7849939e104d0780888ffcafc37e339",
+        "size": 64202,
+        "token": "https://github.com/Irqbalance/irqbalance/archive/refs/tags/v1.9.5.tar.gz#irqbalance-1.9.5.tar.gz",
+        "wanted": "irqbalance-1.9.5.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -80,16 +85,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.9.4-1",
-    "gost12": "d5ad8ab1a2b4c41d0d2b1b8e8cb9b44b2684b149e9f920e8d0c0c6b8aa38956a",
+    "evr": "1.9.5-1",
+    "gost12": "8e5f1046b2717e17f5900a3ff694791293eb7b7d6ab9e6fc83a6b1cded458036",
     "license": "GPL-2.0-only",
     "name_tag": "irqbalance",
-    "preprocessed_sha256": "7c9c8fd38b7667625d0c939c79bd6631272f2aec4f1647ac54ba95b635511165",
+    "preprocessed_sha256": "03dc4910da6e26fe3b611a07886a42b4645b4bf46ea0b28cafff4f3627f97e0a",
     "release": "1",
-    "sha256": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555",
+    "sha256": "3da646a9766d15ee5afd0f20d54f59c6b2db9f9364756b0062157c7b38524fa8",
     "summary": "IRQ balancing for multi-core systems",
     "url": "https://github.com/Irqbalance/irqbalance",
-    "version": "1.9.4"
+    "version": "1.9.5"
   },
   "upstream_hints": {
     "github": [

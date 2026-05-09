@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:irqbalance-1.9.5.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "irqbalance",
     "package_fields": {
@@ -10,8 +16,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "1.9.4-1",
-        "old": "1.9.4-1"
+        "new": "1.9.5-1",
+        "old": "1.9.5-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "1.9.4",
+        "changed": true,
+        "new": "1.9.5",
         "old": "1.9.4"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "irqbalance-1.9.5.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "irqbalance-1.9.4.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555",
+      "changed_vs_lock": true,
+      "dst_sha256": "3da646a9766d15ee5afd0f20d54f59c6b2db9f9364756b0062157c7b38524fa8",
       "exists_in_core": true,
-      "new_sha256": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555",
+      "new_sha256": "3da646a9766d15ee5afd0f20d54f59c6b2db9f9364756b0062157c7b38524fa8",
       "old_lock_sha256": "124bd7f54e9997c1d0cb40b7e7769f8ebeb9f4fe73f44057681df8efd2b4d555"
     },
     "spec_file": "irqbalance.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "irqbalance",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260509T223059Z"
 }
