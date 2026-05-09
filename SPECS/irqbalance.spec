@@ -1,5 +1,5 @@
 Name:           irqbalance
-Version:        1.9.4
+Version:        1.9.5
 Release:        1%{?dist}
 Summary:        IRQ balancing for multi-core systems
 Summary(ru):    Балансировка прерываний для многоядерных систем
@@ -78,5 +78,14 @@ make -k check %{?_smp_mflags} |& tee %{_specdir}/%{name}-check-log || %{nocheck}
 %exclude %dir %{_libdir}/debug
 
 %changelog
+* Sun May 10 2026 NiceOS Team <support@niceos.ru> - 1.9.5-1
+- EN: * Update irqbalance to 1.9.5.
+* Upstream release adds Meson build support and several bugfixes/hardening updates.
+* Validate systemd unit, EnvironmentFile handling, and build flow in NiceOS before merge.
+- RU: * Обновление irqbalance до версии 1.9.5.
+* В upstream-релизе добавлена поддержка сборки через Meson и несколько исправлений/улучшений надёжности.
+* Перед включением в NiceOS требуется проверить systemd-юнит, обработку EnvironmentFile и текущий сценарий сборки.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.4-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
