@@ -23,7 +23,7 @@
     "dir": "irqbalance",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "1.9.4-1",
+    "evr": "1.9.5-1",
     "name": "irqbalance",
     "release": "1",
     "version": "1.9.4"
